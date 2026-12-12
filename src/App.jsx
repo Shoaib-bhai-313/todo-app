@@ -23,7 +23,7 @@ function App() {
         {/* DISPLAY - Calculator display jaisa */}
         <div style={{ background: "rgba(0,0,0,0.4)", borderRadius: "18px", padding: "18px", textAlign: "right", marginBottom: "20px", border: "1px solid rgba(255,255,255,0.1)" }}>
           <div style={{ color: "#ff7ee8", fontSize: "13px" }}>{list.filter(t=>t.done).length} / {list.length} DONE</div>
-          <div style={{ color: "white", fontSize: "28px", fontWeight: "bold" }}>My Todo ✨</div>
+          <div style={{ color: "white", fontSize: "28px", fontWeight: "bold",textAlign:"center" }}>My Todo-App ✨</div>
         </div>
 
         {/* INPUT ROW */}
@@ -32,7 +32,7 @@ function App() {
             value={task}
             onChange={(e) => setTask(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && addTask()}
-            placeholder="Naya kaam likho..."
+            placeholder="Add a new task..."
             style={{ flex: 1, background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)", color: "white", padding: "14px", borderRadius: "15px", outline: "none", fontSize: "15px" }}
           />
           <button onClick={addTask} style={{ background: "linear-gradient(180deg, #00d2ff, #0090ff)", color: "white", border: "none", width: "55px", borderRadius: "15px", fontSize: "26px", cursor: "pointer", boxShadow: "0 0 20px rgba(0,210,255,0.5)" }}>+</button>
@@ -51,7 +51,7 @@ function App() {
 
         {list.length === 0 && <p style={{ textAlign: "center", color: "#aaa", marginTop: "10px" }}>Add Task 👆</p>}
         
-        {list.length > 0 && <button onClick={() => setList([])} style={{ width: "100%", marginTop: "10px", background: "rgba(255,0,150,0.25)", color: "#ff7ee8", border: "1px solid #ff7ee8", padding: "12px", borderRadius: "15px", cursor: "pointer", fontWeight: "bold" }}>Ac - Clear All</button>}
+        {list.length > 0 && <button onClick={() => setList([])} style={{ width: "100%", marginTop: "10px", background: "rgba(255,0,150,0.25)", color: "#ff7ee8", border: "1px solid #ff7ee8", padding: "12px", borderRadius: "15px", cursor: "pointer", fontWeight: "bold" }}>Clear All</button>}
       </div>
     </div>
   );
